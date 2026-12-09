@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dagmawit W. | Full-Stack Web Developer</title>
+<meta name="description" content="Portfolio of Dagmawit W., a full-stack web developer building modern, responsive and user-friendly websites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="bg-glow g1"></div><div class="bg-glow g2"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">Dagmawit<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="layout">
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow reveal">Hello, I'm</p>
+      <h1 class="reveal">Dagmawit <span class="grad">W.</span></h1>
+      <h2 class="reveal"><span id="typed">Full-Stack Web Developer</span><b class="caret"></b></h2>
+      <p class="lead reveal">I build modern, responsive and user-friendly web applications and websites.</p>
+      <div class="btns reveal">
+        <a href="#projects" class="btn primary">View My Projects</a>
+        <a href="#contact" class="btn ghost">Contact Me</a>
+      </div>
+      <div class="scroll-hint reveal"><i></i> Scroll</div>
+    </section>
+
+    <section id="about">
+      <p class="tag reveal">About Me</p>
+      <h3 class="reveal">Designing with care, <span class="grad">building with code.</span></h3>
+      <p class="reveal">I'm a full-stack web developer who enjoys turning ideas into clean, fast and good-looking websites. I work across the whole process: planning the layout, writing responsive front-end code and connecting it to the back end.</p>
+      <p class="reveal">I build business, organization and personal websites with HTML, CSS and JavaScript, and I also work with CMS platforms such as WordPress and Joomla. I care about details: smooth interactions, readable typography and pages that feel great on every screen.</p>
+      <div class="stats reveal">
+        <div><b>Full-Stack</b><span>Front end + back end</span></div>
+        <div><b>Responsive</b><span>Mobile-first builds</span></div>
+        <div><b>CMS</b><span>WordPress &amp; Joomla</span></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <p class="tag reveal">Skills</p>
+      <h3 class="reveal">Tools I <span class="grad">work with</span></h3>
+      <div class="skills" id="skillGrid"></div>
+    </section>
+
+    <section id="projects">
+      <p class="tag reveal">Projects</p>
+      <h3 class="reveal">Selected <span class="grad">work</span></h3>
+      <p class="note reveal">Edit the <code>projects</code> list in <code>main.js</code> to add your screenshots, descriptions and live links.</p>
+      <div class="projects" id="projectGrid"></div>
+    </section>
+
+    <section id="contact">
+      <p class="tag reveal">Contact</p>
+      <h3 class="reveal">Let's build <span class="grad">something great</span></h3>
+      <form id="form" class="form reveal" novalidate>
+        <div class="row">
+          <label>Name<input name="name" required placeholder="Your name"></label>
+          <label>Email<input name="email" type="email" required placeholder="you@email.com"></label>
+        </div>
+        <label>Message<textarea name="message" rows="5" required placeholder="Tell me about your project"></textarea></label>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+      <div class="social reveal" id="socials"></div>
+    </section>
+  </main>
+
+  <aside class="portrait-col" aria-hidden="false">
+    <div class="portrait" id="portrait">
+      <div class="ring r1"></div><div class="ring r2"></div>
+      <div class="frame">
+        <img src="dagmawit.webp" alt="Portrait of Dagmawit W." width="900" height="1350" fetchpriority="high">
+        <div class="shade"></div>
+      </div>
+      <div class="chip c1">&lt;/&gt; Frontend</div>
+      <div class="chip c2">Backend</div>
+    </div>
+  </aside>
+</div>
+
+<footer>© <span id="year"></span> Dagmawit W. · Crafted with HTML, CSS &amp; JavaScript</footer>
+<script src="main.js"></script>
+</body>
+</html>
